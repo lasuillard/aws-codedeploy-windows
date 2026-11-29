@@ -2,7 +2,7 @@
 
 Example deploying a Python application to AWS Windows EC2 instances with CodeDeploy.
 
-## 👀 Overview
+## Overview
 
 This project demonstrates building and deploying a Python application to AWS Windows EC2 instances using CodeDeploy, including the creation of custom AMI images and the setup of the necessary infrastructure. Primary objectives to achieve include:
 
@@ -11,11 +11,11 @@ This project demonstrates building and deploying a Python application to AWS Win
 - **Automated deployment**: Enable seamless and repeatable deployment of the Python application to Windows EC2 instances using AWS CodeDeploy.
 - **Infrastructure as Code**: Manage and provision AWS resources consistently and efficiently using Pulumi.
 
-## 🏗️ Architecture
+## Architecture
 
 ![Architecture Diagram](docs/architecture.png)
 
-### 🗂️ Key directories
+### Key directories
 
 - `assets/`: Assets used in the project. Primarily virtual keyboard images.
 - `deploy/aws-codedeploy/`: Deployment scripts and configurations for AWS CodeDeploy.
@@ -28,7 +28,7 @@ This project demonstrates building and deploying a Python application to AWS Win
 - `src/`: Source code for the demo scraping application.
 - `test/`: Test cases for the application.
 
-## ⚙️ Technical details
+## Technical details
 
 - Pulumi IaC
 
@@ -50,11 +50,11 @@ This project demonstrates building and deploying a Python application to AWS Win
 
     Foundational AWS services that support the overall infrastructure and application deployment, including networking, security, storage, and load balancing. It is not the primary focus of this project but is essential for the proper functioning of the other components.
 
-## 💻 Getting started
+## Getting started
 
 This project is provisioned using Pulumi IaC and deployed via AWS CodeDeploy through GitHub Actions.
 
-### 🛠️ Prerequisites
+### Prerequisites
 
 This repository uses [Nix Flakes](https://nix.dev/concepts/flakes.html) to manage tools. The following tools will be automatically installed (you must have `nix` installed):
 
@@ -67,7 +67,7 @@ This repository uses [Nix Flakes](https://nix.dev/concepts/flakes.html) to manag
 
 Run `nix develop` to activate the environment. This will automatically install the above tools. Alternatively, you can use the included Dev Container configuration which has Nix installed. However, it is recommended to work on the host machine in case a local VM is needed during development, as it provides better performance and access to system resources.
 
-### 🚀 Provisioning infrastructure
+### Provisioning infrastructure
 
 To provision the infrastructure using Pulumi, follow the steps below (AWS and GitHub CLI should be configured in advance):
 
@@ -98,7 +98,7 @@ Once deployed, you can access the application in a browser using the ALB (Applic
 
 ![API documentation page](./docs/api-docs-page.png)
 
-## 🧹 Cleanup
+## Cleanup
 
 Most of the resources created by Pulumi will be removed when running the below commands:
 
