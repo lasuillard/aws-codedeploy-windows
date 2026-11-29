@@ -1,8 +1,8 @@
-# 🪟 Windows Server
+# Windows Server
 
 Virtual machine configuration to provision remote webdrivers (Selenium Grid) on Windows OS.
 
-## 📃 Requirements
+## Requirements
 
 Following tools are required to provision the VM (require root privileges):
 
@@ -10,7 +10,7 @@ Following tools are required to provision the VM (require root privileges):
 - [Libvirt](https://ubuntu.com/server/docs/libvirt)
 - [vagrant-libvirt](https://github.com/vagrant-libvirt/vagrant-libvirt) plugin
 
-## 📦 Provision VM
+## Provision VM
 
 Follow these steps to provision the VM:
 
@@ -20,7 +20,7 @@ Follow these steps to provision the VM:
 1. Find the VM IP address using `sudo vagrant ssh-config`.
 1. Check if Selenium Node is running properly: `curl http://<vm_ip>:5555/status`.
 
-## 🪡 Access to the VM
+## Access to the VM
 
 Vagrant has built-in port forwarding capability. You can use `vagrant rdp` or `vagrant ssh` to access the VM.
 
