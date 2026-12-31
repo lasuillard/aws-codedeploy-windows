@@ -16,7 +16,7 @@ services:
     restart: unless-stopped
 
   chromium:
-    image: selenium/node-chromium:4.44.0@sha256:f6769402be476cfb28e368e5bf4e8154c8b274e361dce24188d264f76e589af4
+    image: selenium/node-chromium:4.55.0@sha256:1c69998b45a741ff5d4a426ec67ac1d3ef1a78a577f8bfe9b7d57340dddc48ae
     profiles:
       - selenium-hub
     depends_on:
