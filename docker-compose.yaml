@@ -1,6 +1,6 @@
 services:
   selenium-hub:
-    image: selenium/hub:4.44.0@sha256:cfd3310c2f6d2509399f216ebe9a21caf7e340460d529ccfe2e39553abc2002c
+    image: selenium/hub:4.55.0@sha256:c6a1fa58e3b380eac8d52cd938a69aba911e4a3cff23b73ea87d8887179d22f3
     profiles:
       - selenium-hub
     ports:
