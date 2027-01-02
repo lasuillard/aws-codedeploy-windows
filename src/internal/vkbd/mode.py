@@ -22,7 +22,7 @@ class BaseKeyboardMode(StateMachine):
     def __init__(
         self,
         *args: Any,
-        vkbd: "BaseVirtualKeyboard[Any, Any]",
+        vkbd: BaseVirtualKeyboard[Any, Any],
         **kwargs: Any,
     ) -> None:
         """
